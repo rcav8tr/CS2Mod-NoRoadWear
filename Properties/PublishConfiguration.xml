@@ -81,7 +81,7 @@ The following mods were used extensively in the development of this mod:
     <Thumbnail Value="Properties/Thumbnail.png" />
 
     <!-- Screenshot.  Copied from Screenshots folder.  Include no spaces in file names.  Max file size is 2.1MB.  Can be set multiple times. -->
-    <Screenshot Value="" />
+    <Screenshot Value="Properties\Screenshots\00Thumbnail.png" />
 
 
     <!-- Tag.  Can be set multiple times. -->
@@ -91,10 +91,10 @@ The following mods were used extensively in the development of this mod:
     <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/no-road-wear.1950714/" />
 
     <!-- Version of the mod.  Copied from assembly Version. -->
-    <ModVersion Value="1.0.0" />
+    <ModVersion Value="1.0.1" />
 
     <!-- Recommended version of the base game to use the mod. -->
-    <GameVersion Value="1.6.4*" />
+    <GameVersion Value="1.7.0*" />
 
     <!-- Dependency for the mod.  Can be set multiple times. -->
     <Dependency Id="" />
@@ -105,11 +105,11 @@ The following mods were used extensively in the development of this mod:
 
     <!-- Change log.  Copied from ChangeLog.md file.  Supports minimal markdown subset. -->
     <ChangeLog>
-- Initial release.
+- Updated for game version 1.7.0.
 </ChangeLog>
 
     <!-- External links.  Can be set multiple times. -->
     <!-- Supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky". -->
     <ExternalLink Type="github" Url="https://github.com/rcav8tr/CS2Mod-NoRoadWear" />
-    <ExternalLink Type="discord" Url="https://discord.com/channels/1024242828114673724/1427010571005460593/1427010571005460593" />
+    <ExternalLink Type="discord" Url="https://discord.com/channels/1024242828114673724/1572732414470393856" />
 </Publish>

@@ -150,25 +150,31 @@ namespace NoRoadWear
                 // Set all existing LaneCondition wear to zero.
                 // Query in loop is adapted from Game.Simulation.NetDeteriorationSystem as of 1.6.4:
                 //m_LaneQuery = GetEntityQuery(ComponentType.ReadWrite<LaneCondition>(), ComponentType.ReadOnly<UpdateFrame>(), ComponentType.Exclude<Deleted>(), ComponentType.Exclude<Temp>());
+                int count = 0;
                 foreach (RefRW<LaneCondition> laneConditionRef in SystemAPI
                     .Query<RefRW<LaneCondition>>()
                     .WithAll<UpdateFrame>()
                     .WithNone<Deleted, Temp>())
                 {
                     laneConditionRef.ValueRW.m_Wear = 0f;
+                    count++;
                 }
+                Mod.log.Info($"Set {count} lane condition to zero.");
 
                 // Set all existing NetCondition wear to zero.
                 // The game would do this eventually on its own due to lane condition wear being zero, but do it here so it is immediate.
                 // Query in loop is adapted from Game.Simulation.NetDeteriorationSystem as of 1.6.4:
                 //m_EdgeQuery = GetEntityQuery(ComponentType.ReadWrite<NetCondition>(), ComponentType.ReadOnly<UpdateFrame>(), ComponentType.Exclude<Deleted>(), ComponentType.Exclude<Temp>());
+                count = 0;
                 foreach (RefRW<NetCondition> netConditionRef in SystemAPI
                     .Query<RefRW<NetCondition>>()
                     .WithAll<UpdateFrame>()
                     .WithNone<Deleted, Temp>())
                 {
                     netConditionRef.ValueRW.m_Wear = 0f;
+                    count++;
                 }
+                Mod.log.Info($"Set {count} net condition to zero.");
 
                 // There is no need to remove existing road MaintenanceRequest.
                 // The game will eventually remove all of them on its own.

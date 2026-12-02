@@ -1,1 +1,1 @@
-- Initial release.
+- Updated for game version 1.7.0.
